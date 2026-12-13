@@ -1,6 +1,6 @@
 # M3U8下载
 
-[M3U8下载](https://getm3u8.com/) 是一个运行在浏览器中的 HLS（m3u8）下载与预览工具。无需安装客户端，也不需要后端服务；解析、下载、合并和保存均在本地浏览器内完成。
+[M3U8下载](https://m3u8.fwsm.cn/) 是一个运行在浏览器中的 HLS（m3u8）下载与预览工具。无需安装客户端，也不需要后端服务；解析、下载、合并和保存均在本地浏览器内完成。
 
 ## 功能
 
@@ -57,7 +57,7 @@
 可通过地址栏参数预填并创建下载任务。建议对 `source` 值进行 URL 编码：
 
 ```text
-https://getm3u8.com/?source=https%3A%2F%2Fexample.com%2Fvideo.m3u8&title=demo&format=ts
+https://m3u8.fwsm.cn/?source=https%3A%2F%2Fexample.com%2Fvideo.m3u8&title=demo&format=ts
 ```
 
 支持的参数：
@@ -76,7 +76,7 @@ https://getm3u8.com/?source=https%3A%2F%2Fexample.com%2Fvideo.m3u8&title=demo&fo
 例如，以下链接会从源地址中移除 `token` 和 `expires`：
 
 ```text
-https://getm3u8.com/?source=https%3A%2F%2Fexample.com%2Fvideo.m3u8%3Ftoken%3Dabc%26expires%3D123&_ignore=token,expires
+https://m3u8.fwsm.cn/?source=https%3A%2F%2Fexample.com%2Fvideo.m3u8%3Ftoken%3Dabc%26expires%3D123&_ignore=token,expires
 ```
 
 ## 实验能力
